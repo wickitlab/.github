@@ -1,0 +1,41 @@
+name: Bug report
+description: Something does not work the way its README says it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. A security problem goes through the security policy instead, never a public issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead. Screenshots are welcome here.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: The release, tag or commit you were on.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, and anything else that matters here (browser, .NET, Node or Rust version).
+  - type: textarea
+    id: output
+    attributes:
+      label: Error output
+      description: Paste any error text or log lines. Take out tokens, keys and personal data first.
+      render: text
